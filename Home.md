@@ -2,6 +2,7 @@
 
 ##Actual Situation / How i got the idea
 I was building a flat for me and my girlfriend(not anymore) where i did a lot of the work myself or together with her father. 
+
 A few things were done by contractors i.e. mains distribution, floor heating system.
 After the whole external installation was finished by the plumber they wanted to sell us thermostats for the price of 350€ per room. Challenged by that price i figured it would be much cheaper and better integrated to build a system myself.
 
