@@ -1,4 +1,4 @@
-#Welcome to the heatmaster wiki!
+#Welcome to the HeatMaster wiki!
 
 ##Project Description
 A Apple Homekit Bridge realized on a Raspberry Pi(running Win 10 IoT Core) with [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS), [GnatMQ as the MQTT Broker](https://github.com/ppatierno/gnatmq), ESP-01 with DHT22 as the temperature Sensors and ESP-12 as the controller of the valve drivers.
