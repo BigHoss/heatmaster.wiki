@@ -1,4 +1,4 @@
-#Welcome to the HeatMaster wiki!
+#Project Description
 
 ##Actual Situation / How i got the idea
 I was building a flat for me and my girlfriend(not anymore) where i did a lot of the work myself or together with her father. 
