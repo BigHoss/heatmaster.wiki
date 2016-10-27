@@ -1,0 +1,1 @@
+![Heating Distribution](https://github.com/BigHoss/heatmaster/blob/master/materials/heating_distribution.jpg)
