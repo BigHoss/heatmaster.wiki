@@ -18,7 +18,10 @@ Qty.|Type
 4x|ESP-01
 4x|DHT22
 1x|ESP-12
-4x|24v valve driver
+4x|24V valve driver
+1x|24VDC PSU
+1x|24VDC to 3.3VDC Step Down Converter for the ESPs
+
 
 All the links with the information to realize the project(more of a reference for myself)
 [Link Collection](https://github.com/BigHoss/heatmaster/wiki/Link-Collection)
